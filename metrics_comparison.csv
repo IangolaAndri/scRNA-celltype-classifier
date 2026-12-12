@@ -1,0 +1,3 @@
+model,accuracy,macro_f1
+LogisticRegression (Baseline),0.9185606060606061,0.862659480351917
+PyTorch CellTypeMLP,0.8958333333333334,0.6991810863179071
